@@ -22,7 +22,8 @@ The general process for getting set up is as follows:
 | New PC Build | $100 | A fully working desktop ready to go |
 
 ### System Upgrade Pricing:
-$100 is the maximum cost when bundling the individual upgrade options listed below
+> Note: The maximum cost when bundling upgrade options will not exceed the $100 new PC build fee.
+
 | item | price | notes |
 |----------|----------|-------|
 | CPU Upgrade | $30 | |
