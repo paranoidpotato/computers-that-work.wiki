@@ -21,10 +21,10 @@ The general process for getting set up is as follows:
 |----------|----------|-------|
 | New PC Build | $100 | A fully working desktop ready to go |
 
-### Existing System Upgrade Pricing:
+### System Upgrade Pricing:
+$100 is the maximum cost when bundling the individual upgrade options listed below
 | item | price | notes |
 |----------|----------|-------|
-| Total System Upgrade Bundle | $100 | This is the maximum cost when bundling the individual upgrade options listed below |
 | CPU Upgrade | $30 | |
 | Air Cooler Upgrade | $30 | |
 | No LED AIO Liquid Cooler Upgrade | $40 | |
