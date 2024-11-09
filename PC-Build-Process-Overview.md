@@ -26,9 +26,7 @@ $100 is the maximum cost when bundling the individual upgrade options listed bel
 | item | price | notes |
 |----------|----------|-------|
 | CPU Upgrade | $30 | |
-| Air Cooler Upgrade | $30 | |
-| No LED AIO Liquid Cooler Upgrade | $40 | |
-| RGB LED AIO Liquid Cooler Upgrade | $60 | |
+| CPU Cooler Upgrade | $40 | |
 | Motherboard Upgrade | $50 | |
 | RAM Upgrade | $20 | |
 | SSD Upgrade | $20 | Does not include an Operating System Reinstall |
