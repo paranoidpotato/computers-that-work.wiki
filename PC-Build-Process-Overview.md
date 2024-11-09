@@ -37,10 +37,9 @@ The general process for getting set up is as follows:
 | Power Supply Upgrade | $40 | |
 | Operating System Reinstall | $50 | This will delete all of your data |
 
-### Service Pricing:
+### Extra Service Pricing:
 | item | price | notes |
 |----------|----------|-------|
-| At Home Setup | $100 | I'll bring the PC to your house and setup the system and any included accessories. |
 | Custom Water Cooling | $300 | Includes the full loop. Soft tubing only. Cooling for the CPU Only. |
 
 ## References
