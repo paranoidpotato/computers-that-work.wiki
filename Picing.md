@@ -26,4 +26,4 @@
 ### System Diagnostics Pricing:
 | item | price | notes |
 |----------|----------|-------|
-| Troubleshooting | $40 | This includes a time and cost estimate to get the computer up and running |
+| Troubleshooting | $40 | I will figure out what is wrong with the machine. This also includes a time and cost estimate to get the computer up and running. |
