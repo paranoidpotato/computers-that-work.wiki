@@ -12,11 +12,18 @@ The general process for getting set up is as follows:
 1. Email all of the parts invoices to you for future warranty claims.
 1. Optionally deliver and set it up at your place for an additional $100. 
 
+### Included: 
+- Initial Tech Support: All builds come with **14 days** of tech support. 
+- Warranty! All new parts come with their own warranty. If a part is defective I can help you with the manufacturer's replacement process.
+
 ### Not included:
-- Tech support. The new computer is guaranteed to work flawlessly, if there are any issues out of the box I will take care of them within 14 days for free.
+- Extended Tech Support. I can troubleshoot and fix your PC for an additional fee. My builds are guaranteed to work flawlessly, if there are any issues out of the box I will take care of them within the 14 day period for free.
+
+### Things I don't do
 - Data backup or storage.
 - Custom water cooling for graphics cards.
-- I do not use cases with PCI express riser cables.
+- I do not use or guarantee functionality of cases with PCI express riser cables.
+- Returns. I don't really have a mechanism for returns, but if you're not satisfied with the build for whatever reason we can figure something out so you're happy! 
 
 ## References
 - https://www.reddit.com/r/buildapcsales
