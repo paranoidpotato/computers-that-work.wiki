@@ -14,7 +14,7 @@
 - 
 >**Are you reusing any components or accessories of an existing setup? If so, please list the brands and models for each.** 
 - 
->**Do you have any specific size or case preference? (Small form factor shoebox/mid tower/massive full tower) As well as styles, colors, window or not, etc), or a particular color theme preference for the parts?**
+>**Do you have any specific size or case preference? (Small form factor shoebox/mid tower/massive full tower). As well as styles, colors, window or not, etc), or a particular color theme preference for the parts?**
 - 
 >**Do you need a copy of Windows included in the budget? If so, do you have a preference on which edition (home, pro, something else)?**
 - 
