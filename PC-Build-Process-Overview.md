@@ -6,10 +6,10 @@ The general process for getting set up is as follows:
 1. Pick up the PC when it’s ready. (Alternatively I deliver and set it up at your place for an additional $100). 
 
 ### I will:
-1. Purchase all parts on your behalf, and send an email with all invoices/receipts.
+1. Purchase all parts on your behalf.
 1. Build the PC and get it all updated ready to go out of the box. 
    1. This includes assembly, bios update, OS install, driver install, and validation that everything works as expected.
-1. Email all of the parts invoices to you for future warranty claims.
+1. Email all of the part invoices to you.
 1. Optionally deliver and set it up at your place for an additional $100. 
 
 ### Included: 
