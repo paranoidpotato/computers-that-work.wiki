@@ -2,7 +2,7 @@ The general process for getting set up is as follows:
 
 ### You will:
 1. Fill out the [PC Build Questionaire](https://github.com/aesser11/computers-that-work/wiki/PC-Build-Questionnaire). Answer these question and send in whatever format works best for you (email, text, discord, whatever). 
-1. Send a deposit up front for half of the estimated build that is planned out. The estimate will be sent ahead of time and we will revise and tweak until you're 100% happy with the proposed setup. Send payment via Cash, check, Venmo, PayPal.
+1. Send a deposit up front for half of the estimated build that is planned out. The estimate will be sent ahead of time and we will revise and tweak until you're 100% happy with the proposed setup. Send payment via Cash or Check. Alternatively I accept all electronic payments (Venmo, PayPal, Apple Pay, etc...) for an additional 3% fee.  
 1. Pick up the PC when it’s ready. (Alternatively I deliver and set it up at your place for an additional **$100**). 
 
 ### I will:
