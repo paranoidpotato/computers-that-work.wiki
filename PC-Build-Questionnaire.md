@@ -16,7 +16,7 @@
 - 
 >**Do you have any specific size or case preference? (Small form factor shoebox/mid tower/massive full tower) As well as styles, colors, window or not, etc), or a particular color theme preference for the parts?**
 - 
->**Do you need a copy of Windows included in the budget? If you do need one included, do you have a preference on which edition?**
+>**Do you need a copy of Windows included in the budget? If so, do you have a preference on which edition (home, pro, something else)?**
 - 
 >**Are there any specific features or items you want added to the build? Include any extra info or particulars here.**
 - 
