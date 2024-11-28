@@ -2,6 +2,7 @@
 | item | price | notes |
 |----------|----------|-------|
 | New PC Build | $100 | A fully working desktop ready to go |
+| Microcenter Trip | $30 | I'll make a trip to Microcenter and pick up deals |
 
 ### System Upgrade Pricing:
 > Note: The maximum cost when bundling upgrade options will not exceed the $100 new PC build fee.
