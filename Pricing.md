@@ -19,12 +19,12 @@
 | Power Supply Upgrade | $40 | |
 | Operating System Reinstall | $50 | This will delete all of your data |
 
-### Extra Service Pricing:
-| item | price | notes |
-|----------|----------|-------|
-| Custom Water Cooling | $300 | Includes the full loop. Soft tubing only. Cooling for the CPU Only. |
-
 ### System Diagnostics Pricing:
 | item | price | notes |
 |----------|----------|-------|
 | Troubleshooting | $40 | I will figure out what is wrong with the machine. This also includes a time and cost estimate to get the computer up and running. |
+
+### Boutique Build Pricing:
+| item | price | notes |
+|----------|----------|-------|
+| Add Custom Water Cooling | $300 | Includes the service to build the full loop. Soft tubing only. Cooling for the CPU only. Does not include parts. |
