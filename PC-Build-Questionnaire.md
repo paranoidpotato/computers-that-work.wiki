@@ -6,7 +6,7 @@
 - 
 >**What is your maximum budget? (Subtotal after shipping), not including tax.**
 - 
->**Are you okay with used parts? If you’re not sure we can chat about the pros and cons.**
+>**Are you okay with saving money on used parts? If you’re not sure we can chat about the pros and cons. The trade-off is primarily the limited warranty period**
 - 
 >**What items need to be included in the budget? Tower, operating system, monitor, keyboard, mouse, desk pad, headset, anything else)**
 - 
