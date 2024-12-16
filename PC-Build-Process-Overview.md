@@ -12,16 +12,16 @@ The general process for getting set up is as follows:
 1. I can purchase all of the parts for you.
 1. You can purchase the parts and ship them/drop them off to me. I will get specific vendor links @ prices for you to buy. Let me know if the vendor prices don't match up in the estimate and I can find you competitively price equivalents. You are responsible for purchasing the correct part and shipping it to the correct location.
 
-### Remaining Payment:
-1. The remaining payment is due when you pick up the PC. Again I accept payment via `Cash` or `Check` or `Electronic Payments` (Venmo, PayPal, etc...)
-> Note: Electronic payments add an additional `3%` fee if using **Goods & Services**.
-
 ### Build Process:
 1. I will build the PC and get it all updated ready to go out of the box. 
    1. This includes assembly, bios update, OS install, driver install, and validation that everything works as expected.
 1. Email all of the part invoices to you if I purchased them on your behalf.
 1. Keep you posted on the progress.
 1. Coordinate a pickup time that works best for you.
+
+### Remaining Payment:
+1. The remaining payment is due when you pick up the PC. Again I accept payment via `Cash` or `Check` or `Electronic Payments` (Venmo, PayPal, etc...)
+> Note: Electronic payments add an additional `3%` fee if using **Goods & Services**.
 
 ***
 
