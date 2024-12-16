@@ -4,7 +4,7 @@
 - 
 >**When do you want the PC? ASAP ETA is approximately 2 weeks.**
 - 
->**What is your maximum budget?**
+>**What is your maximum budget? (Subtotal after shipping), not including tax.**
 - 
 >**Are you okay with used parts? If you’re not sure we can chat about the pros and cons.**
 - 
