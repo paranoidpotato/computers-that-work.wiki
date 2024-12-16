@@ -4,14 +4,17 @@ The general process for getting set up is as follows:
 1. Fill out the [PC Build Questionaire](https://github.com/aesser11/computers-that-work/wiki/PC-Build-Questionnaire). Answer these question and send in whatever format works best for you (email, text, discord, whatever).
 > Note: The estimate will be sent ahead of time and we will revise and tweak until you're 100% happy with the proposed setup. 
 
+### Initial Deposit:
+1. Send a deposit up front for the `$100` build fee. Send payment via `Cash` or `Check` or `Electronic Payments` (Venmo, PayPal, etc...)
+> Note: Electronic payments add an additional `3%` fee if using **Goods & Services**.
+
 ### Purchase Process: [2 Options]
 1. I can purchase all of the parts for you.
 1. You can purchase the parts and ship them/drop them off to me. I will get specific vendor links @ prices for you to buy. Let me know if the vendor prices don't match up in the estimate and I can find you competitively price equivalents. You are responsible for purchasing the correct part and shipping it to the correct location.
 
-### Payment:
-1. Send a deposit up front for the `$100` build fee. Send payment via `Cash` or `Check` or `Electronic Payments` (Venmo, PayPal, etc...)
+### Remaining Payment:
+1. The remaining payment is due when you pick up the PC. Again I accept payment via `Cash` or `Check` or `Electronic Payments` (Venmo, PayPal, etc...)
 > Note: Electronic payments add an additional `3%` fee if using **Goods & Services**.
-1. The remaining payment is due when you pick up the PC. 
 
 ### Build Process:
 1. I will build the PC and get it all updated ready to go out of the box. 
