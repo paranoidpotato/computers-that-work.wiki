@@ -18,5 +18,5 @@
 - show hidden files/folders (default to not show)
 - show file extensions (default to not show)
 
->**Gaming
+>**Gaming**
 - Automatically optimize game settings with the Nvidia App? (default to yes)
