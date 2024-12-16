@@ -1,5 +1,3 @@
-The general process for getting set up is as follows:
-
 ### Before Purchase:
 1. Fill out the [PC Build Questionaire](https://github.com/aesser11/computers-that-work/wiki/PC-Build-Questionnaire). Answer these question and send in whatever format works best for you (email, text, discord, whatever).
 > Note: The estimate will be sent ahead of time and we will revise and tweak until you're 100% happy with the proposed setup. 
@@ -20,7 +18,7 @@ The general process for getting set up is as follows:
 1. Coordinate a pickup time that works best for you.
 
 ### Remaining Payment:
-1. The remaining payment is due when you pick up the PC. Again I accept payment via `Cash` or `Check` or `Electronic Payments` (Venmo, PayPal, etc...)
+1. The remaining payment is due when you pick up the PC. Again, I accept payment via `Cash` or `Check` or `Electronic Payments` (Venmo, PayPal, etc...)
 > Note: Electronic payments add an additional `3%` fee if using **Goods & Services**.
 
 ***
