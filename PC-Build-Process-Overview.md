@@ -11,13 +11,14 @@ The general process for getting set up is as follows:
 ### Payment:
 1. Send a deposit up front for the `$100` build fee. Send payment via `Cash` or `Check` or `Electronic Payments` (Venmo, PayPal, etc...)
 > Note: Electronic payments add an additional `3%` fee if using **Goods & Services**.
-1. Pick up the PC when it’s ready. 
+1. The remaining payment is due when you pick up the PC. 
 
 ### Build Process:
 1. I will build the PC and get it all updated ready to go out of the box. 
    1. This includes assembly, bios update, OS install, driver install, and validation that everything works as expected.
 1. Email all of the part invoices to you if I purchased them on your behalf.
 1. Keep you posted on the progress.
+1. Coordinate a pickup time that works best for you.
 
 ***
 
