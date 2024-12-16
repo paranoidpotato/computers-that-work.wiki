@@ -16,7 +16,7 @@
 - 
 >**Do you have any specific size or case preference? (Small form factor shoebox/mid tower/massive full tower). As well as styles, colors, window or not, etc), or a particular color theme preference for the parts?**
 - 
->**Do you need a Windows license included in the budget? If so, do you have a preference on which edition?: (Home, Professional, Something Else? Whatever is cheapest?). Compare editions [here](https://www.microsoft.com/en-us/windows/compare-windows-11-home-vs-pro-versions#tabs1-2)**
+>**Do you need a Windows license included in the budget? If so, do you have a preference on which edition?: [Home, Professional, Something Else, Whatever is cheapest]. The main difference is the support for `BitLocker Drive Encryption`. [Comparison Here](https://www.microsoft.com/en-us/windows/compare-windows-11-home-vs-pro-versions#tabs1-2)**
 - 
 >**Are there any specific features or items you want added to the build? Include any extra info or particulars here.**
 - 
