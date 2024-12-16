@@ -12,7 +12,8 @@
 
 ### Build Process:
 1. I will build the PC and get it all updated ready to go out of the box. 
-   1. This includes assembly, bios update, OS install, driver install, and validation that everything works as expected.
+   1. This includes assembly, bios update, operating system install, driver install, and validation that everything works as expected.
+   1. Optionally I can configure the operating system settings and preload any software you would like, otherwise I just leave everything as-is out of the box.
 1. Email all of the part invoices to you if I purchased them on your behalf.
 1. Keep you posted on the progress.
 1. Coordinate a pickup time that works best for you.
