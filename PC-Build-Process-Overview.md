@@ -6,7 +6,7 @@
 1. Send a deposit up front for the `$100` build fee. Send payment via `Cash` or `Check` or `Electronic Payments` (Venmo, PayPal, etc...)
 > Note: Electronic payments add an additional `3%` fee if using **Goods & Services**.
 
-### Purchase Process: [2 Options]
+### Parts Purchase Process: [2 Options]
 1. I can purchase all of the parts for you.
 1. You can purchase the parts and ship them/drop them off to me. I will get specific vendor links @ prices for you to buy. Let me know if the vendor prices don't match up in the estimate and I can find you competitively price equivalents. You are responsible for purchasing the correct part and shipping it to the correct location.
 
