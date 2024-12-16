@@ -1,16 +1,25 @@
 The general process for getting set up is as follows:
 
-### You will:
-1. Fill out the [PC Build Questionaire](https://github.com/aesser11/computers-that-work/wiki/PC-Build-Questionnaire). Answer these question and send in whatever format works best for you (email, text, discord, whatever). 
-1. Send a deposit up front for half of the estimated build that is planned out. The estimate will be sent ahead of time and we will revise and tweak until you're 100% happy with the proposed setup. Send payment via Cash or Check. Alternatively I accept all electronic payments (Venmo, PayPal, Apple Pay, etc...) for an additional **3%** fee.  
-1. Pick up the PC when it’s ready. (Alternatively I deliver and set it up at your place for an additional **$100**). 
+### Before Purchase:
+1. Fill out the [PC Build Questionaire](https://github.com/aesser11/computers-that-work/wiki/PC-Build-Questionnaire). Answer these question and send in whatever format works best for you (email, text, discord, whatever).
+> Note: The estimate will be sent ahead of time and we will revise and tweak until you're 100% happy with the proposed setup. 
 
-### I will:
-1. Purchase all parts on your behalf.
-1. Build the PC and get it all updated ready to go out of the box. 
+### Purchase Process: [2 Options]
+1. I can purchase all of the parts for you.
+1. You can purchase the parts and ship them/drop them off to me. I will get specific vendor links @ prices for you to buy. Let me know if the vendor prices don't match up in the estimate and I can find you competitively price equivalents. You are responsible for purchasing the correct part and shipping it to the correct location.
+
+### Payment:
+1. Send a deposit up front for the `$100` build fee. Send payment via `Cash` or `Check` or `Electronic Payments` (Venmo, PayPal, etc...)
+> Note: Electronic payments add an additional `3%` fee if using **Goods & Services**.
+1. Pick up the PC when it’s ready. 
+
+### Build Process:
+1. I will build the PC and get it all updated ready to go out of the box. 
    1. This includes assembly, bios update, OS install, driver install, and validation that everything works as expected.
-1. Email all of the part invoices to you.
-1. Optionally deliver and set it up at your place for an additional **$100**. 
+1. Email all of the part invoices to you if I purchased them on your behalf.
+1. Keep you posted on the progress.
+
+***
 
 ### Included: 
 - Initial Tech Support: All builds come with **14 days** of tech support. 
