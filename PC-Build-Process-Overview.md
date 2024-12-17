@@ -33,7 +33,6 @@
 
 ### Things I don't do
 - Data backup or storage.
-- Custom water cooling for graphics cards.
 - I do not use or guarantee functionality of cases with PCI express riser cables.
 - Returns. I don't really have a mechanism for returns, but if you're not satisfied with the build for whatever reason we can figure something out so you're happy! 
 
