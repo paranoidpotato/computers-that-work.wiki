@@ -1,4 +1,3 @@
-## List any Windows 11 customization here**
 >**Preload Software**
 - google chrome
 - discord
