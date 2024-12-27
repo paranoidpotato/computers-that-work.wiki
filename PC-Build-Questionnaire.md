@@ -6,7 +6,7 @@
 - 
 >**Are you okay with saving money on used parts? If you’re not sure we can chat about the pros and cons. The trade-off is primarily the limited warranty period**
 - 
->**Do you need a Windows 11 license included in the budget? If so, do you have a preference on which edition?: [Home, Professional, Something Else, Whatever is cheapest]. The main difference is the support for `BitLocker Drive Encryption`. [Comparison Here](https://www.microsoft.com/en-us/windows/compare-windows-11-home-vs-pro-versions#tabs1-2) [And Here](https://liliputing.com/differences-between-windows-11-home-pro-enterprise-and-education/)**
+>**Do you need a Windows 11 license included in the budget? If so, do you have a preference on which edition?: [Home, Professional, Something Else, Whatever is cheapest]. The main difference is the support for `BitLocker Drive Encryption`. [Comparison Here](https://www.microsoft.com/en-us/windows/compare-windows-11-home-vs-pro-versions#tabs1-2) - [And Here](https://liliputing.com/differences-between-windows-11-home-pro-enterprise-and-education/)**
 - 
 >**What items need to be included in the budget? Tower, operating system, monitor, keyboard, mouse, desk pad, headset, anything else)**
 - 
