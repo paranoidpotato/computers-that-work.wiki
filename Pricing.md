@@ -17,6 +17,7 @@
 | Graphics Card Upgrade | $20 | |
 | Compatible Case Upgrade | $40 | |
 | Power Supply Upgrade | $40 | |
+| BIOS/UEFI Firmware Update | $20 | |
 | Operating System Reinstall | $50 | This will delete all of your data |
 
 ### System Diagnostics Pricing:
