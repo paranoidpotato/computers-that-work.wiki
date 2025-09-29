@@ -28,4 +28,5 @@
 ### Boutique Build Pricing:
 | item | price | notes |
 |----------|----------|-------|
-| Add Custom Water Cooling | $300 | Includes the service to build the full loop. Soft tubing only. Cooling for the CPU only. Does not include parts. |
+| Add Custom CPU Water Cooling | $300 | Includes the service to build the full loop. Soft tubing only. Cooling for the CPU only. Does not include parts.|
+| Add Custom Full System (CPU + GPU) Water Cooling | $400 | Includes the service to build the full loop. Soft tubing only. Does not include parts.
