@@ -26,7 +26,8 @@
 
 ### Included: 
 - Initial Tech Support: All builds come with **14 days** of tech support. 
-- Warranty! All new parts come with their own warranty. If a part is defective I can help you with the manufacturer's replacement process.
+- Warranty! All new parts come with their own warranty through the manufacturer. If a part is defective I can guide you through the manufacturer's replacement process.
+- Any questions/concerns/advice via email/messaging anytime.
 
 ### Not included:
 - Extended Tech Support. I can troubleshoot and fix your PC for an additional fee. My builds are guaranteed to work flawlessly, if there are any issues out of the box I will take care of them within the 14 day period for free.
