@@ -12,6 +12,8 @@
 - 
 >**Will this computer be placed on the floor? If yes, will it be placed on carpet? (On top of the desk is the recommended location).**
 - 
+>**Do you have cats? If yes, I will configure the airflow so it can still cool properly when they inevitably sit on top of it.**
+- 
 >**How much storage do you need? 1TB, 2TB, 4TB, something else?**
 - 
 >**Are you reusing any components or accessories of an existing setup? If so, please list the brands and models for each.** 
